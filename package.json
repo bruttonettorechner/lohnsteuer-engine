@@ -1,0 +1,19 @@
+{
+  "name": "lohnsteuer-engine",
+  "version": "1.0.0",
+  "description": "Brutto-Netto-Berechnung nach dem BMF-Programmablaufplan (PAP) 2026 und Entwurf 2027 – die Engine hinter bruttonettorechners.de",
+  "main": "engine.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["brutto-netto", "lohnsteuer", "gehaltsrechner", "programmablaufplan", "sozialversicherung", "steuerklasse"],
+  "homepage": "https://bruttonettorechners.de/so-rechnen-wir/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bruttonettorechner/lohnsteuer-engine.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
